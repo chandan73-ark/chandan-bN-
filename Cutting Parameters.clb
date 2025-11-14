@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnLibrary>
+    <Material name="Acrilyc">
+        <Entry Thickness="6.0000" Desc="only for cutting">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Acrilyc/6.0000/only for cutting"/>
+                <minPower Value="10"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="10"/>
+                <maxPower2 Value="20"/>
+                <speed Value="22"/>
+                <PPI Value="0"/>
+                <perfLen Value="0"/>
+                <perfSkip Value="0"/>
+                <dotTime Value="1"/>
+                <dotSpacing Value="0.01"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+                <tabCount Value="1"/>
+                <tabCountMax Value="1"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Basswood">
+        <Entry Thickness="6.0000" Desc="only for cutting">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Basswood/6.0000/only for cutting"/>
+                <minPower Value="10"/>
+                <maxPower Value="100"/>
+                <minPower2 Value="10"/>
+                <maxPower2 Value="20"/>
+                <speed Value="22"/>
+                <PPI Value="0"/>
+                <numPasses Value="3"/>
+                <perfLen Value="0"/>
+                <perfSkip Value="0"/>
+                <dotTime Value="1"/>
+                <dotSpacing Value="0.01"/>
+                <overscan Value="0"/>
+                <priority Value="0"/>
+                <tabCount Value="1"/>
+                <tabCountMax Value="1"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="High Density Wood">
+        <Entry Thickness="150.0000" Desc="wood">
+            <CutSetting type="Image">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="High Density Wood/150.0000/wood"/>
+                <minPower Value="40"/>
+                <maxPower Value="50"/>
+                <minPower2 Value="10"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <PPI Value="0"/>
+                <perfLen Value="0"/>
+                <perfSkip Value="0"/>
+                <dotTime Value="1"/>
+                <dotSpacing Value="0.01"/>
+                <scanOpt Value="individual"/>
+                <overscan Value="0"/>
+                <interval Value="0.0508"/>
+                <priority Value="0"/>
+                <tabCount Value="1"/>
+                <tabCountMax Value="1"/>
+                <ditherMode Value="dithered"/>
+                <dpi Value="500"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+</LightBurnLibrary>
